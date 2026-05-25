@@ -1,0 +1,35 @@
+# SFTP credentials
+.vscode/sftp.json
+!.vscode/sftp.json.example
+sftp-config.json
+
+# WordPress core (not tracked)
+wp/wp-admin/
+wp/wp-includes/
+wp/wp-*.php
+wp/index.php
+wp/xmlrpc.php
+wp/license.txt
+wp/readme.html
+
+# WordPress uploads and generated files
+wp/wp-content/uploads/
+wp/wp-content/upgrade/
+wp/wp-content/cache/
+wp/wp-content/backup-db/
+
+# Third-party themes and plugins (not ours)
+wp/wp-content/themes/*/
+!wp/wp-content/themes/Divi-child/
+wp/wp-content/plugins/*/
+!wp/wp-content/plugins/ccul/
+
+# Logs and OS files
+error_log
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Legacy / unused folders
+wp-old/

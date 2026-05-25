@@ -1,0 +1,241 @@
+/*
+ Theme Name:   Divi Child
+ Theme URI:    http://example.com/twenty-fifteen-child/
+ Description:  Twenty Fifteen Child Theme
+ Author:       Plura
+ Author URI:   http://plura.pt
+ Template:     Divi
+ Version:      1.0.7
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Tags:         light, dark, two-columns, right-sidebar, responsive-layout, accessibility-ready
+ Text Domain:  divi-child
+*/
+
+
+
+#logo 																								{ outline: 1px solid transparent; }
+
+figure.transparent img { background-color: #efefef; }
+
+
+
+/* ARTICLE */
+article .entry-content ol,
+article .entry-content ul {
+
+	list-style-position: outside !important;
+
+}
+
+
+/* PUBLICATIONS:ARCHIVE; */
+.page-id-2145 .et_pb_blog_grid article .entry-content .post-content 								{ display: none; }
+
+/*PUBLICATIONS: SINGLE*/
+article.post.category-publications .entry-content 													{ text-align: justify; }
+
+
+
+/* NEWS AND MEETINGS */
+.single article a[href$='doc']:only-child,
+.single article a[href$='docx']:only-child,
+.single article a[href$='pdf']:only-child,
+.category article .more-link,
+.page .et_pb_blog_0 article .more-link,
+.page-id-759 article .more-link																		{ border: 1px solid #999; color: #999;  display: inline-block; text-transform: capitalize; }
+
+/* dims */
+.single article a:only-child[href$='doc'],
+.single article a:only-child[href$='docx'],
+.single article a:only-child[href$='pdf'],
+.category article .more-link,
+.page .et_pb_blog_0 article .more-link,
+.page-id-759 article .more-link  																	{ border-radius: 4px; padding: 6px;  }
+.category article .more-link,
+.page .et_pb_blog_0 article .more-link,
+.page-id-759 article .more-link  																	{ margin-top: 15px; }
+.category article .more-link::after,
+.page .et_pb_blog_0 article .more-link::after,
+.page-id-759 article .more-link::after 																{ margin-left: 4px; }
+.single article a:only-child[href$='doc']::before,
+.single article a:only-child[href$='docx']::before,
+.single article a:only-child[href$='pdf']::before 													{ margin-right: 6px; }
+
+
+/* FOOTER */
+#main-footer #footer-info 																			{ margin-right: 20px; }
+#main-footer .special-thanks 																		{ align-items: center; background-color: #fff; display: flex; flex-wrap: wrap; justify-content: space-around; width: 100%;  }
+#main-footer .special-thanks img 																	{ display: inline-block; height: auto; }
+
+
+#main-footer .social-media-icon {
+	display: inline-block;
+	text-decoration: none;
+}
+
+#main-footer .social-media-icon:not(:last-child) {
+	margin-right: 5px;
+}
+
+#main-footer .social-media-icon span 														{ display: none; }
+#main-footer .social-media-icon::before 														{ 
+	align-items: center;
+	background-color: #fff;
+	border-radius: 50%;
+	color: #222;
+	display: flex;
+	height: 30px;
+	justify-content: center;
+	width: 30px;	
+}
+
+
+footer .widget_nav_menu {
+	width: 100%;
+}
+
+footer .widget_nav_menu #menu-main-menu {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px 30px;
+}
+
+footer .widget_nav_menu #menu-main-menu > .menu-item > a {
+	font-weight: bold;
+}
+
+
+
+
+/* dims */
+#main-footer .special-thanks 																		{ padding: 15px; }
+#main-footer .special-thanks img 																	{ max-height: 100px; max-width: 150px; }
+
+
+/* RESEARCH MODULE */
+.page-id-97 .et_pb_row_1 .et_pb_blurb h4 															{ min-height: 41px; }
+
+/*RESEARCH MODULE*/
+.et_pb_slides[data-label]::before 																	{
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50% );	
+	position: absolute; 
+	z-index: 999; 
+	content: attr(data-label); 
+	font-size: 46px;
+	font-weight: 300;
+	line-height: 46px;
+	text-align: center;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+	word-wrap: break-word;
+}
+
+
+.et_pb_column:not(.et_pb_column_4_4) .et_pb_team_member 											{ cursor: pointer; }
+.et_pb_column:not(.et_pb_column_4_4) .et_pb_team_member_description>*:not(.et_pb_member_position):not(.et_pb_module_header)
+
+{
+
+	display: none;
+
+}
+
+
+article #modal-profile 																				{ z-index: 100002; }
+article #modal-profile .modal-body 																	{ text-align: justify; }
+article #modal-profile .modal-title 																{ font-weight: bold; }
+body>.modal-backdrop 																				{ z-index: 100001; }
+
+
+/* TEAM MEMBERS */
+.et_pb_column:not(.et_pb_column_4_4) .et_pb_team_member .et_pb_team_member_image img {
+	-moz-border-radius: 50%;
+	-webkit-border-radius: 50%;
+	border-radius: 50%;
+	height: var(--w);
+	object-fit: cover;
+}
+
+
+.et_pb_column:not(.et_pb_column_4_4) .et_pb_team_member .et_pb_module_header {
+	font-size: 1em;
+	font-weight: 400;
+	min-height: 50px;
+	text-align: center;
+}
+
+
+
+@media (max-width: 991px)	{
+
+	#main-footer .special-thanks a:not(:nth-last-of-type(-n+2))>img 								{ margin-bottom: 15px; }
+
+}
+
+@media (min-width: 992px)	{
+
+	/* navigation */
+	#top-menu>li 																					{ padding-right: 10px; }
+	#top-menu>li>a 																					{ padding-left: 10px; padding-right: 10px; }
+
+	#main-footer .special-thanks 																	{ padding: 15px 50px 15px 50px; }
+	#main-footer .special-thanks img 																{ max-width: 240px; max-height: 110px; }
+	#main-footer .special-thanks a[href*="medicina"] img 											{ max-width: 300px; }
+
+}
+
+
+/* FONTS */
+.single article a:only-child[href$='doc']::before,
+.single article a:only-child[href$='docx']::before,
+.single article a:only-child[href$='pdf']::before,
+.category article .more-link::after,
+.page .et_pb_blog_0 article .more-link::after,
+.page-id-759 article .more-link::after,
+#main-footer .social-media-icon::before 														{ 
+	font-style: normal;
+    font-variant: normal;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+}
+
+.single article a:only-child[href$='doc']::before,
+.single article a:only-child[href$='docx']::before,
+.single article a:only-child[href$='pdf']::before,
+.category article .more-link::after,
+.page .et_pb_blog_0 article .more-link::after,
+.page-id-759 article .more-link::after 																{ font-family: 'FontAwesome' /*"Font Awesome 5 Free";*/  }
+#main-footer .social-media-icon::before  													{ font-family: 'FontAwesome'; /*"Font Awesome 5 Brands";*/ }
+
+.single article a:only-child[href$='doc']::before,
+.single article a:only-child[href$='docx']::before,
+.single article a:only-child[href$='pdf']::before,
+#main-footer .social-media-icon::before 	 													{ font-weight: 400; }
+.category article .more-link::after,
+.page .et_pb_blog_0 article .more-link::after,
+.page-id-759 article .more-link::after 																{ font-weight: 900; }
+
+
+
+.single article a:only-child[href$='doc']::before,
+.single article a:only-child[href$='docx']::before 													{ content: '\f1c2'; }
+.single article a:only-child[href$='pdf']::before 													{ content: '\f1c1'; }
+
+.category article .more-link::after,
+.page .et_pb_blog_0 article .more-link::after,
+.page-id-759 article .more-link::after 																{ content: '\f0a9'; }
+
+
+#main-footer .social-media-icon::before 														{ font-size: 1rem; }
+#main-footer .social-media-icon[href*="facebook"]::before 									{ content: "\f39e"; }
+#main-footer .social-media-icon[href*="instagram"]::before 									{ content: "\f16d"; }
+#main-footer .social-media-icon[href*="linkedin"]::before 									{ content: "\f0e1"; }
+#main-footer .social-media-icon[href*="twitter"]::before 									{ content: "\f099"; }
+
+
+/*article #modal-profile .flex				{ display: flex; justify-content: center; align-items: center; width: 100%; height: 100%; }
+
+article #modal-profile .modal-dialog		{ margin:0; }*/
+
