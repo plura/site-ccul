@@ -12,17 +12,14 @@ wp/xmlrpc.php
 wp/license.txt
 wp/readme.html
 
-# WordPress uploads and generated files
+
+# WordPress wp-content (only uploads/cache, our code is at root)
 wp/wp-content/uploads/
 wp/wp-content/upgrade/
 wp/wp-content/cache/
 wp/wp-content/backup-db/
-
-# Third-party themes and plugins (not ours)
-wp/wp-content/themes/*/
-!wp/wp-content/themes/Divi-child/
-wp/wp-content/plugins/*/
-!wp/wp-content/plugins/ccul/
+wp/wp-content/themes/
+wp/wp-content/plugins/
 
 # Logs and OS files
 error_log

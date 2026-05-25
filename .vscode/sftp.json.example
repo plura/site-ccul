@@ -1,19 +1,42 @@
-{
-    "name": "My Server",
-    "host": "",
-    "protocol": "ftp",
-    "port": 21,
-    "username": "",
-    "password": "",
-    "remotePath": "/public_html/",
-    "uploadOnSave": false,
-    "useTempFile": false,
-    "openSsh": false,
-    "secure": true,
-    "secureOptions": {
-        "rejectUnauthorized": false
+[
+    {
+        "name": "CCUL Plugin",
+        "context": "plugin",
+        "host": "",
+        "protocol": "ftp",
+        "port": 21,
+        "username": "",
+        "password": "",
+        "remotePath": "/public_html/wp/wp-content/plugins/ccul",
+        "uploadOnSave": false,
+        "useTempFile": false,
+        "openSsh": false,
+        "secure": true,
+        "secureOptions": {
+            "rejectUnauthorized": false
+        },
+        "syncOption": {
+            "delete": true
+        }
     },
-    "syncOption": {
-        "delete": true
+    {
+        "name": "CCUL Theme",
+        "context": "theme",
+        "host": "",
+        "protocol": "ftp",
+        "port": 21,
+        "username": "",
+        "password": "",
+        "remotePath": "/public_html/wp/wp-content/themes/Divi-child",
+        "uploadOnSave": false,
+        "useTempFile": false,
+        "openSsh": false,
+        "secure": true,
+        "secureOptions": {
+            "rejectUnauthorized": false
+        },
+        "syncOption": {
+            "delete": true
+        }
     }
-}
+]

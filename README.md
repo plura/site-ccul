@@ -4,8 +4,8 @@ WordPress theme and plugin for CCUL, the Cardiovascular Centre of the University
 
 ## Structure
 
-- `wp/wp-content/themes/Divi-child/` — Divi child theme
-- `wp/wp-content/plugins/ccul/` — site-specific plugin
+- `theme/` — Divi child theme (deploys to `wp/wp-content/themes/Divi-child/`)
+- `plugin/` — site-specific plugin (deploys to `wp/wp-content/plugins/ccul/`)
 
 ## SFTP Setup
 
